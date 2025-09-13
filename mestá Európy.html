@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<head>
+    <title> Mestá Európy</title>
+    <style>
+        table{
+            margin: 0 auto;
+            border-collapse: collapse;
+        }
+        caption{
+            text-transform: uppercase;
+            font-size: 2rem;
+            margin: 0 0 1rem 0;
+        }
+        td,th {
+            border: 1px black solid;
+            text-align: center;
+            padding: 0 0.5rem;
+        }
+        img {
+            height: 65px;
+        }
+
+        body {
+            counter-reset: index;
+        }
+        td:first-child::before {
+            counter-increment: index; 
+            content: counter(index);
+            color: white;           
+        }
+        td:first-child {
+            background-color: cornflowerblue;
+            opacity: 0.5;        
+        }
+
+        
+    </style>    
+</head>
+
+<body>
+    <table>
+        <caption>Mestá Európy</caption>
+            <tr>
+                <th>#</th>
+                <th>Mesto</th>
+                <th>Počet obyvateľov</th>
+                <th>Rozloha</th>
+                <th>Nadmorská výška</th>
+                <th>Erb</th>
+            </tr>
+            <tr>    
+                <td></td>
+                <td>Bratislava</td>
+                <td>475 503</td>
+                <td>367 km<sup>2</sup></td>
+                <td>134 m. n. m.</td>
+                <td><img src="BA_erb.png"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>Praha</td>
+                <td>1 325 280</td>
+                <td>496 km<sup>2</sup></td>
+                <td>177-399 m. n. m.</td>
+                <td><img src="PR_erb.png"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>Viedeň</td>
+                <td>1 920 949</td>
+                <td>414,82 km<sup>2</sup></td> 
+                <td>151-542 m. n. m.</td>
+                <td><img src="VI_erb.png"></td>       
+            </tr>
+            <tr>
+                <td></td>
+                <td>Budapešť</td>
+                <td>1 752 286</td>
+                <td>525,16 km<sup>2</sup></td>
+                <td>96-529 m. n. m.</td>
+                <td><img src="BU_erb.png"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>Kyjev</td>
+                <td>2 952 301</td>
+                <td>847 km<sup>2</sup></td>
+                <td>197 m. n. m.</td>
+                <td><img src="KY_erb.png"></td>
+            </tr>              
+
+
+
+    </table>
+
+
+</body>    
